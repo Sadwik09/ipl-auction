@@ -1,0 +1,28 @@
+MI Player Image Names:
+======================
+Name the image files exactly as shown below (lowercase, hyphen-separated, .jpg extension):
+
+1. rohit-sharma.jpg
+2. suryakumar-yadav.jpg
+3. robin-minz.jpg
+4. sherfane-rutherford.jpg
+5. ryan-rickelton.jpg
+6. quinton-de-kock.jpg
+7. danish-malewar.jpg
+8. tilak-varma.jpg
+9. hardik-pandya.jpg
+10. naman-dhir.jpg
+11. mitchell-santner.jpg
+12. raj-angad-bawa.jpg
+13. atharva-ankolekar.jpg
+14. mayank-rawat.jpg
+15. corbin-bosch.jpg
+16. will-jacks.jpg
+17. shardul-thakur.jpg
+18. jasprit-bumrah.jpg
+19. trent-boult.jpg
+20. deepak-chahar.jpg
+21. mayank-markande.jpg
+22. ashwani-kumar.jpg
+23. mohammad-izhar.jpg
+24. raghu-sharma.jpg

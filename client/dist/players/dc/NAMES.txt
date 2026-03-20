@@ -1,0 +1,29 @@
+DC Player Image Names:
+======================
+Name the image files exactly as shown below (lowercase, hyphen-separated, .jpg extension):
+
+1. kl-rahul.jpg
+2. karun-nair.jpg
+3. david-miller.jpg
+4. ben-duckett.jpg
+5. pathum-nissanka.jpg
+6. sahil-parakh.jpg
+7. prithvi-shaw.jpg
+8. abishek-porel.jpg
+9. tristan-stubbs.jpg
+10. axar-patel.jpg
+11. sameer-rizvi.jpg
+12. ashutosh-sharma.jpg
+13. vipraj-nigam.jpg
+14. ajay-mandal.jpg
+15. tripurana-vijay.jpg
+16. madhav-tiwari.jpg
+17. auqib-dar.jpg
+18. nitish-rana.jpg
+19. mitchell-starc.jpg
+20. t-natarajan.jpg
+21. mukesh-kumar.jpg
+22. dushmantha-chameera.jpg
+23. lungi-ngidi.jpg
+24. kyle-jamieson.jpg
+25. kuldeep-yadav.jpg

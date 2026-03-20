@@ -1,0 +1,29 @@
+GT Player Image Names:
+======================
+Name the image files exactly as shown below (lowercase, hyphen-separated, .jpg extension):
+
+1. shubman-gill.jpg
+2. jos-buttler.jpg
+3. kumar-kushagra.jpg
+4. anuj-rawat.jpg
+5. tom-banton.jpg
+6. glenn-phillips.jpg
+7. nishant-sindhu.jpg
+8. washington-sundar.jpg
+9. mohd-arshad-khan.jpg
+10. sai-kishore.jpg
+11. jayant-yadav.jpg
+12. jason-holder.jpg
+13. sai-sudharsan.jpg
+14. shahrukh-khan.jpg
+15. kagiso-rabada.jpg
+16. mohammed-siraj.jpg
+17. prasidh-krishna.jpg
+18. manav-suthar.jpg
+19. gurnoor-singh-brar.jpg
+20. ishant-sharma.jpg
+21. ashok-sharma.jpg
+22. prithvi-raj-yarra.jpg
+23. luke-wood.jpg
+24. rahul-tewatia.jpg
+25. rashid-khan.jpg

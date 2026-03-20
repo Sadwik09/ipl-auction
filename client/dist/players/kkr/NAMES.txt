@@ -1,0 +1,28 @@
+KKR Player Image Names:
+=======================
+Name the image files exactly as shown below (lowercase, hyphen-separated, .jpg extension):
+
+1. ajinkya-rahane.jpg
+2. angkrish-raghuvanshi.jpg
+3. manish-pandey.jpg
+4. rinku-singh.jpg
+5. rovman-powell.jpg
+6. finn-allen.jpg
+7. tim-seifert.jpg
+8. tejasvi-singh.jpg
+9. rahul-tripathi.jpg
+10. cameron-green.jpg
+11. anukul-roy.jpg
+12. sarthak-ranjan.jpg
+13. daksh-kamra.jpg
+14. rachin-ravindra.jpg
+15. ramandeep-singh.jpg
+16. vaibhav-arora.jpg
+17. matheesha-pathirana.jpg
+18. kartik-tyagi.jpg
+19. prashant-solanki.jpg
+20. akash-deep.jpg
+21. harshit-rana.jpg
+22. umran-malik.jpg
+23. sunil-narine.jpg
+24. varun-chakravarthy.jpg

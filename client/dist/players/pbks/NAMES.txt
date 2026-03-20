@@ -1,0 +1,29 @@
+PBKS Player Image Names:
+========================
+Name the image files exactly as shown below (lowercase, hyphen-separated, .jpg extension):
+
+1. shreyas-iyer.jpg
+2. nehal-wadhera.jpg
+3. vishnu-vinod.jpg
+4. harnoor-pannu.jpg
+5. pyla-avinash.jpg
+6. prabhsimran-singh.jpg
+7. shashank-singh.jpg
+8. marcus-stoinis.jpg
+9. harpreet-brar.jpg
+10. marco-jansen.jpg
+11. azmatullah-omarzai.jpg
+12. priyansh-arya.jpg
+13. musheer-khan.jpg
+14. suryansh-shedge.jpg
+15. mitch-owen.jpg
+16. cooper-connolly.jpg
+17. ben-dwarshuis.jpg
+18. arshdeep-singh.jpg
+19. yuzvendra-chahal.jpg
+20. vyshak-vijaykumar.jpg
+21. yash-thakur.jpg
+22. xavier-bartlett.jpg
+23. pravin-dubey.jpg
+24. vishal-nishad.jpg
+25. lockie-ferguson.jpg

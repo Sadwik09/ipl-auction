@@ -1,0 +1,28 @@
+RCB Player Image Names:
+=======================
+Name the image files exactly as shown below (lowercase, hyphen-separated, .jpg extension):
+
+1. virat-kohli.jpg
+2. phil-salt.jpg
+3. devdutt-padikkal.jpg
+4. rajat-patidar.jpg
+5. jitesh-sharma.jpg
+6. jordan-cox.jpg
+7. krunal-pandya.jpg
+8. tim-david.jpg
+9. romario-shepherd.jpg
+10. jacob-bethell.jpg
+11. venkatesh-iyer.jpg
+12. satvik-deswal.jpg
+13. mangesh-yadav.jpg
+14. vicky-ostwal.jpg
+15. vihaan-malhotra.jpg
+16. kanishk-chouhan.jpg
+17. bhuvneshwar-kumar.jpg
+18. josh-hazlewood.jpg
+19. yash-dayal.jpg
+20. nuwan-thushara.jpg
+21. suyash-sharma.jpg
+22. rasikh-dar.jpg
+23. jacob-duffy.jpg
+24. abhinandan-singh.jpg

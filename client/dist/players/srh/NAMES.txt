@@ -1,0 +1,28 @@
+SRH Player Image Names:
+=======================
+Name the image files exactly as shown below (lowercase, hyphen-separated, .jpg extension):
+
+1. ishan-kishan.jpg
+2. aniket-verma.jpg
+3. smaran-ravichandran.jpg
+4. salil-arora.jpg
+5. heinrich-klaasen.jpg
+6. travis-head.jpg
+7. harshal-patel.jpg
+8. kamindu-mendis.jpg
+9. harsh-dubey.jpg
+10. brydon-carse.jpg
+11. shivang-kumar.jpg
+12. liam-livingstone.jpg
+13. jack-edwards.jpg
+14. abhishek-sharma.jpg
+15. nitish-kumar-reddy.jpg
+16. pat-cummins.jpg
+17. zeeshan-ansari.jpg
+18. jaydev-unadkat.jpg
+19. eshan-malinga.jpg
+20. sakib-hussain.jpg
+21. onkar-tarmale.jpg
+22. amit-kumar.jpg
+23. praful-hinge.jpg
+24. shivam-mavi.jpg

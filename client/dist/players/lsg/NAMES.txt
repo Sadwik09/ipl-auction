@@ -1,0 +1,29 @@
+LSG Player Image Names:
+=======================
+Name the image files exactly as shown below (lowercase, hyphen-separated, .jpg extension):
+
+1. rishabh-pant.jpg
+2. aiden-markram.jpg
+3. himmat-singh.jpg
+4. matthew-breetzke.jpg
+5. mukul-choudhary.jpg
+6. akshat-raghuwanshi.jpg
+7. josh-inglis.jpg
+8. nicholas-pooran.jpg
+9. mitchell-marsh.jpg
+10. abdul-samad.jpg
+11. shahbaz-ahmed.jpg
+12. arshin-kulkarni.jpg
+13. wanindu-hasaranga.jpg
+14. ayush-badoni.jpg
+15. mohammad-shami.jpg
+16. avesh-khan.jpg
+17. m-siddharth.jpg
+18. digvesh-singh.jpg
+19. akash-singh.jpg
+20. prince-yadav.jpg
+21. arjun-tendulkar.jpg
+22. anrich-nortje.jpg
+23. naman-tiwari.jpg
+24. mayank-yadav.jpg
+25. mohsin-khan.jpg

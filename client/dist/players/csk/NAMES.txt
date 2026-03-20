@@ -1,0 +1,29 @@
+CSK Player Image Names:
+========================
+Name the image files exactly as shown below (lowercase, hyphen-separated, .jpg extension):
+
+1. ruturaj-gaikwad.jpg
+2. ms-dhoni.jpg
+3. sanju-samson.jpg
+4. dewald-brevis.jpg
+5. ayush-mhatre.jpg
+6. kartik-sharma.jpg
+7. sarfaraz-khan.jpg
+8. urvil-patel.jpg
+9. anshul-kamboj.jpg
+10. jamie-overton.jpg
+11. ramakrishna-ghosh.jpg
+12. prashant-veer.jpg
+13. matthew-short.jpg
+14. aman-khan.jpg
+15. zak-foulkes.jpg
+16. shivam-dube.jpg
+17. khaleel-ahmed.jpg
+18. noor-ahmad.jpg
+19. mukesh-choudhary.jpg
+20. nathan-ellis.jpg
+21. shreyas-gopal.jpg
+22. gurjapneet-singh.jpg
+23. akeal-hosein.jpg
+24. matt-henry.jpg
+25. rahul-chahar.jpg

@@ -1,0 +1,29 @@
+RR Player Image Names:
+======================
+Name the image files exactly as shown below (lowercase, hyphen-separated, .jpg extension):
+
+1. riyan-parag.jpg
+2. shubham-dubey.jpg
+3. vaibhav-suryavanshi.jpg
+4. donovan-ferreira.jpg
+5. lhuan-dre-pretorius.jpg
+6. ravi-singh.jpg
+7. aman-rao-perala.jpg
+8. shimron-hetmyer.jpg
+9. yashasvi-jaiswal.jpg
+10. dhruv-jurel.jpg
+11. yudhvir-singh-charak.jpg
+12. ravindra-jadeja.jpg
+13. sam-curran.jpg
+14. jofra-archer.jpg
+15. tushar-deshpande.jpg
+16. kwena-maphaka.jpg
+17. ravi-bishnoi.jpg
+18. sushant-mishra.jpg
+19. yash-raj-punia.jpg
+20. vignesh-puthur.jpg
+21. brijesh-sharma.jpg
+22. adam-milne.jpg
+23. kuldeep-sen.jpg
+24. sandeep-sharma.jpg
+25. nandre-burger.jpg
