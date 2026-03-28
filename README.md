@@ -1,4 +1,4 @@
-# 🏏 IPL Auction Live 2026
+# 🏏 IPL Auction Live 2k26
 
 [![GitHub](https://img.shields.io/badge/GitHub-Sadwik09%2Fipl--auction-blue)](https://github.com/Sadwik09/ipl-auction)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
